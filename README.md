@@ -21,17 +21,25 @@
 - **CSS:** Styling for a visually appealing game interface.
 - **JavaScript:** Game logic and interactivity.
 
+### ⚙️ Installation & Setup
+No complicated installation is required! Since this is a static site, you can run it locally:
+
+- Clone the repository:   `git clone https://github.com/SANCHITA-BAKALE-05/simon-says-game.git`
+
+- Navigate to the folder: `cd simon-says-game`
+
+- Open the game: Simply double-click home.html to open it in your favorite browser.
 
 ### 🤝 Contributing:
 
-Contributions are welcome! If you have ideas for new features (like sound effects, high scores, or difficulty levels), feel free to:
+Contributions are welcome! If you have ideas for new features (like sound effects), feel free to:
 
 1.Fork the Project.
 
-2.Create your Feature Branch (git checkout -b feature/AmazingFeature).
+2.Create your Feature Branch (`git checkout -b feature/AmazingFeature`).
 
-3.Commit your Changes (git commit -m 'Add some AmazingFeature').
+3.Commit your Changes (`git commit -m 'Add some AmazingFeature'`).
 
-4.Push to the Branch (git push origin feature/AmazingFeature).
+4.Push to the Branch (`git push origin feature/AmazingFeature`).
 
 5.Open a Pull Request.
